@@ -1,0 +1,16 @@
+# macOS system files
+.DS_Store
+
+# Node modules (in case you add npm or React later)
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
